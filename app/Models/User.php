@@ -11,7 +11,10 @@ use Illuminate\Notifications\Notifiable;
 class User extends Authenticatable
 {
     /** @use HasFactory<\Database\Factories\UserFactory> */
-    use HasFactory, Notifiable, HasApiTokens;
+    use HasFactory, Notifiable;
+    
+    // NOTE: look here
+    use HasApiTokens;
 
     /**
      * The attributes that are mass assignable.

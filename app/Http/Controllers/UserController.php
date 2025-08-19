@@ -16,6 +16,7 @@ class UserController extends Controller
         return response()->json($users);
     }
 
+    // NOTE: look here
     /**
      * Store a newly created resource in storage.
      */
